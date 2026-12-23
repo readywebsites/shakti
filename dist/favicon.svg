@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 112" fill="none">
+  <!-- Top Chevron -->
+  <polygon points="50,4 94,30 94,50 50,24 26,38 6,26" fill="#DF3830" />
+  <!-- Middle Left Ribbon -->
+  <polygon points="6,31 48,56 48,76 6,51" fill="#DF3830" />
+  <!-- Middle Right Ribbon -->
+  <polygon points="52,29 90,52 70,64 52,53" fill="#DF3830" />
+  <!-- Bottom Chevron -->
+  <polygon points="6,56 50,82 94,56 94,76 50,102 6,76" fill="#DF3830" />
+</svg>
